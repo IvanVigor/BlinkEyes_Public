@@ -40,13 +40,11 @@
         <div class="cta"><a class="btn" href="#pricing">Try free for 7 days</a><a class="btn ghost" href="#how">See how it works</a></div>
         <p class="sub">Then <strong>€9.99</strong> once. No subscription. A Windows version is in the planning stage.</p>
 
-        <div class="stage" role="img" aria-label="A Mac desktop with the BlinkTide menu open: blink rate over the last 60 seconds, session total, a five-minute chart and detection sensitivity. The screen then dims and shows the reminder: Blink.">
+        <div class="stage" role="img" aria-label="A Mac desktop with the BlinkTide menu open: blink rate over the last 60 seconds, session total, a five-minute chart and detection sensitivity. An example of the optional Blink reminder follows.">
           <img class="stage-photo" src="assets/launch/wallpaper.jpg" width="2880" height="1600" fetchpriority="high" alt="">
           <div class="stage-bar" aria-hidden="true"><b>BlinkTide</b><span class="bar-right"><span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c3-5 6.2-7.2 10-7.2S19 7 22 12c-3 5-6.2 7.2-10 7.2S5 17 2 12Z" fill="#fff"/><circle cx="12" cy="12" r="3.6" fill="#1c2a30"/></svg>6.0</span></span></div>
           <img class="stage-menu" src="assets/launch/menu.png" width="538" height="908" alt="">
-          <span class="stage-dim" aria-hidden="true"></span>
           <img class="stage-card" src="assets/launch/card.png" width="570" height="231" alt="">
-          <span class="lid-top" aria-hidden="true"></span><span class="lid-bottom" aria-hidden="true"></span>
         </div>
 
         <ul class="facts" aria-label="At a glance">
@@ -72,7 +70,7 @@
           </li>
           <li class="step rise">
             <h3>Get reminded when it's time.</h3>
-            <p>When no blink is detected for the time you set, the screen dims softly and one word appears. In timer mode, a gentle chime plays and the menu bar eye blinks green.</p>
+            <p>After the delay you set, a Blink cue can appear. Screen dimming is off by default. Timer mode uses a chime and a menu bar cue.</p>
             <div class="step-art art-photo art-dim"><img src="assets/launch/card.png" width="570" height="231" loading="lazy" alt="The on-screen reminder: Blink."></div>
           </li>
         </ol>
@@ -88,7 +86,7 @@
             <div>
               <p class="tag">Camera mode</p>
               <h3>Your blink rate, right in the menu bar.</h3>
-              <p>BlinkTide uses your webcam and native Apple technologies to detect blinks on your device.</p>
+              <p>Apple Vision locates your eyes. As you move, BlinkTide adapts its estimate of how open they look. It learns on your Mac, even offline.</p>
               <ul class="ticks">
                 <li>Estimates for the last 60 seconds and the current session</li>
                 <li>A chart of your last five minutes</li>
@@ -115,7 +113,7 @@
               <ul class="ticks">
                 <li>Reminder delay from 3 to 20 seconds without a blink</li>
                 <li>Show or hide the on-screen reminder</li>
-                <li>Background dimming with adjustable strength and fade</li>
+                <li>Optional dimming for up to 6 seconds, off by default</li>
                 <li>Optional 20-20-20 breaks, every 5 to 60 minutes</li>
               </ul>
             </div>
@@ -130,12 +128,12 @@
           <article class="card c4 rise">
             <svg class="mini" viewBox="0 0 320 180" aria-hidden="true"><circle class="s-dim" cx="120" cy="70" r="28"/><path class="s-dim" d="M70 150c4-34 24-48 50-48s46 14 50 48"/><rect class="f" x="218" y="62" width="14" height="56" rx="5"/><rect class="f" x="244" y="62" width="14" height="56" rx="5"/></svg>
             <h3>Quiet when you step away</h3>
-            <p>When your face isn't in view, BlinkTide pauses by itself. You won't come back to a screen asking you to blink.</p>
+            <p>If BlinkTide loses sight of you or detects multiple faces, estimates pause. The camera stays on to check for a single face.</p>
           </article>
           <article class="card c4 rise">
             <svg class="mini" viewBox="0 0 320 180" aria-hidden="true"><path class="s-dim" d="M74 78H246" style="stroke-dasharray:none;stroke:rgba(241,246,242,.2)"/><circle class="f" cx="74" cy="78" r="13"/><circle class="f" cx="131" cy="78" r="13"/><circle class="f-soft" cx="189" cy="78" r="13"/><circle class="f-soft" cx="246" cy="78" r="13"/><text x="74" y="124" text-anchor="middle">Look</text><text x="131" y="124" text-anchor="middle">Blink</text><text x="189" y="124" text-anchor="middle">Glance</text><text x="246" y="124" text-anchor="middle">Turn</text></svg>
-            <h3>Calibrates itself, or with you</h3>
-            <p>Calibration is automatic. For a closer fit, choose Calibrate Detection and follow four guided steps.</p>
+            <h3>Learns as you move</h3>
+            <p>BlinkTide adapts to changes in head angle and distance during your session. You can also use Calibrate Detection for a guided setup.</p>
           </article>
           <article class="card c4 rise">
             <svg class="mini" viewBox="0 0 320 180" aria-hidden="true"><rect class="track" x="50" y="80" width="220" height="10" rx="5"/><circle class="knob" cx="160" cy="85" r="19"/><text x="50" y="136">Less</text><text x="270" y="136" text-anchor="end">More</text></svg>
@@ -239,6 +237,8 @@
         <div>
           <details><summary>Does BlinkTide record or upload my camera?</summary><p>No. Camera frames are processed in memory on your Mac and BlinkTide doesn't use facial recognition. No camera image, blink measurement or BlinkTide content leaves your Mac.</p></details>
           <details><summary>Do I have to use the camera?</summary><p>No. Timer mode keeps the camera off and reminds you with a gentle chime and a green eye cue in the menu bar, from every 30 seconds to every 15 minutes.</p></details>
+          <details id="online-learning"><summary>What does online learning mean here?</summary><p>It means learning as you use the app. In camera mode, BlinkTide uses stable observations of open eyes to adjust its estimates as your head angle or distance changes. This works offline. The temporary references stay in memory on your Mac and disappear when you quit. BlinkTide does not identify you or train a shared model. Timer mode skips this process. <a href="privacy/#learning">How the camera data is handled</a>.</p></details>
+          <details><summary>When should I pause reminders?</summary><p>Sounds and visual cues can distract you. Optional dimming can make text and alerts harder to see. Choose Pause reminders before operating machinery or monitoring critical information. Leave dimming off if you are sensitive to light changes. Stop using the app if you feel unwell. <a href="support/#safe-use">How to control effects and sound</a>.</p></details>
           <details><summary>How accurate is the blink count?</summary><p>It's an estimate, not an exact count. Lighting, eyewear and camera position can affect it. Camera Preview shows how well your eyes are detected, and you can adjust the sensitivity at any time.</p></details>
           <details><summary>What happens when the free trial ends?</summary><p>You start the trial through the App Store with no charge, and nothing renews automatically. After 7 days, continuing to use BlinkTide requires a one-time purchase at the price Apple shows before confirmation. The trial is available once per Apple Account.</p></details>
           <details><summary>Is there a subscription?</summary><p>No. The launch price is €9.99. You pay once through Apple. A later price increase never triggers a new charge for an existing purchase.</p></details>
